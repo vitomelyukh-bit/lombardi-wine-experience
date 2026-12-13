@@ -51,6 +51,9 @@ const hasFunding = funding.note !== '' || funding.logos.length > 0;
         {legal.vatNumber && <span> · P.IVA {legal.vatNumber}</span>}
         {legal.address && <span> · {legal.address}</span>}
       </p>
+      <p class="site-footer__credit">
+        Sito realizzato da <a href="https://vitastrategy.it" target="_blank" rel="noopener">vitastrategy</a>
+      </p>
     </div>
   </div>
 </footer>
@@ -117,5 +120,15 @@ const hasFunding = funding.note !== '' || funding.logos.length > 0;
     font-size: 0.8125rem;
     letter-spacing: 0.04em;
     color: color-mix(in srgb, var(--calce) 64%, transparent);
+  }
+
+  .site-footer__credit {
+    margin-top: 0.5rem;
+    font-size: 11px;
+    opacity: 0.6;
+  }
+
+  .site-footer__credit a {
+    color: inherit;
   }
 </style>
